@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
+
+/* CSS Custom Properties for the Soul Brew Coffee theme */
+:root {
+  /* Colors */
+  --background: #FAF5F0;
+  --foreground: #333333;
+  --card: #FFFFFF;
+  --card-foreground: #333333;
+  --primary: #4A2C2A;
+  --primary-foreground: #FAF5F0;
+  --secondary: #E1B24B;
+  --secondary-foreground: #4A2C2A;
+  --muted: #F5F5F5;
+  --muted-foreground: #666666;
+  --accent: #E1B24B;
+  --accent-foreground: #4A2C2A;
+  --destructive: #DC2626;
+  --destructive-foreground: #FAF5F0;
+  --border: #E5E5E5;
+  --input: #F5F5F5;
+  --ring: #4A2C2A;
+  
+  /* Custom theme colors */
+  --coffee-brown: #4A2C2A;
+  --cream: #FAF5F0;
+  --mustard: #E1B24B;
+  --slate-gray: #4A4A4A;
+  
+  /* Typography */
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-lora: 'Lora', serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 4rem;
+  
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1A1A1A;
+    --foreground: #FAF5F0;
+    --card: #2A2A2A;
+    --card-foreground: #FAF5F0;
+    --primary: #E1B24B;
+    --primary-foreground: #1A1A1A;
+    --secondary: #4A2C2A;
+    --secondary-foreground: #FAF5F0;
+    --muted: #3A3A3A;
+    --muted-foreground: #CCCCCC;
+    --accent: #4A2C2A;
+    --accent-foreground: #FAF5F0;
+    --destructive: #EF4444;
+    --destructive-foreground: #FAF5F0;
+    --border: #404040;
+    --input: #3A3A3A;
+    --ring: #E1B24B;
+  }
+}
+
+/* Global reset and base styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-inter);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--foreground);
+  background-color: var(--background);
+  min-height: 100vh;
+}
+
+/* Typography classes */
+.heading-serif {
+  font-family: var(--font-lora);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.heading-sans {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Utility classes - these will be replaced with CSS Modules later */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.hidden {
+  display: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--spacing-sm);
+  }
+}
